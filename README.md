@@ -116,19 +116,7 @@ The project aims to transform raw retail transaction data into meaningful and ac
 
 By identifying purchasing relationships and frequently bought-together products, RetailIQ helps retailers optimize their strategies, improve sales performance and enhance customer satisfaction.
 
-## Project Team
+[![Architecture diagram of saranya-aluru/market-basket-analysis-for-retail-shopping](https://gitdiagram.com/saranya-aluru/market-basket-analysis-for-retail-shopping/diagram.png)](https://gitdiagram.com/saranya-aluru/market-basket-analysis-for-retail-shopping?utm_source=readme&utm_medium=picture)
 
-| Name | Roll Number |
-|---|---|
-| A. Saranya | 2520080012 |
-| D. Shamika Hasini | 2520080033 |
-| M. Ananya | 2520080069 |
 
-**Team Number:** 15  
-**Section:** 12
 
-**Project Guide:** Dr. Dyuthi Banerjee  
-**Department:** Artificial Intelligence and Data Science
-
-**Course:** Data Warehousing and Mining (25AD2203E)  
-**Academic Year:** 2026–2027
